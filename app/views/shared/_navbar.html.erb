@@ -49,7 +49,7 @@
                             <% if Current.user.piggybanks.where(deleted: true).count > 0 %>
                                 <a href='/piggybanks/restore' class='menu-item'>
                                     <span class='bi bi-trash'></span> Restore Deleted Goals
-                            []        </a>
+                                </a>
                             <% end %>
                             <hr class='menu-divider' />
                             <%= link_to logout_path, class: 'menu-item' do %>
