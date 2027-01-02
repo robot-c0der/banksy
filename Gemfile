@@ -9,13 +9,12 @@ gem 'dotenv-rails', '~> 2.8', '>= 2.8.1'
 gem "bcrypt", "~> 3.1.22"
 gem "bootsnap", require: false
 
-gem 'bootstrap', '~> 5.3.2'
-gem 'dartsass-rails'
-gem 'dartsass-sprockets'
+# gem 'bootstrap', '~> 5.3.2'
+# gem 'dartsass-sprockets'
 gem "importmap-rails"
 gem 'pg', '~> 1.5', '>= 1.5.4'
 gem "puma", "~> 7.2"
-gem "sprockets-rails"
+gem "propshaft"
 gem "stimulus-rails"
 gem "turbo-rails"
 gem "tzinfo-data", platforms: %i[ windows jruby ]
