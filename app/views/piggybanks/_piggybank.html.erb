@@ -10,7 +10,7 @@
             </div>
             <div class='row align-items-center'>
                 <div class='sm:col-1'>
-                    <button class='btn sm:btn' type='button' data-bs-target='#remove-modal<%= piggybank.id %>' data-bs-toggle='modal'>
+                    <button class='btn sm:btn' type='button' data-bs-target='#remove-modal<%= piggybank.id %>' data-bs-toggle='dialog'>
                         <span class='bi bi-dash-square'></span>
                     </button>
                 </div>
@@ -18,7 +18,7 @@
                     <%= number_to_currency(piggybank.current_amount) %> / <%= number_to_currency(piggybank.goal_amount) %>
                 </span>
                 <div class='sm:col-1'>
-                    <button class='btn btn-sm' type='button' data-bs-target='#add-modal<%= piggybank.id %>' data-bs-toggle='modal'>
+                    <button class='btn btn-sm' type='button' data-bs-target='#add-modal<%= piggybank.id %>' data-bs-toggle='dialog'>
                         <span class='bi bi-plus-square'></span>
                     </button>
                 </div>
